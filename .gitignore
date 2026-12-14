@@ -1,0 +1,48 @@
+# Python / Jupyter / Conda
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# SolidWorks temporary lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+
+# ANSYS / MAPDL / Fluent large solver scratch & result files
+*.rst
+*.rth
+*.db
+*.dbb
+*.emat
+*.esav
+*.full
+*.page
+*.err
+*.log
+*.out
+*.mntr
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+*.trn
+*.wbpj
+*_files/
+
+# Large exported geometry batches (keep folder via .gitkeep; commit curated samples selectively)
+cad/exported_step/*.step
+cad/exported_step/*.stp
+cad/exported_step/*.stl
+!cad/exported_step/.gitkeep

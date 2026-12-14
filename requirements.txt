@@ -1,0 +1,14 @@
+# Core scientific & plotting stack
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+
+# Parametric CAD (install via conda-forge: `conda install -c conda-forge cadquery`)
+# cadquery
+
+# ANSYS Python ecosystem (install on Day 9 / Day 18 when ANSYS Student is ready)
+# ansys-mapdl-core
+# ansys-fluent-core
+# pyvista
